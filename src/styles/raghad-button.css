@@ -1,0 +1,75 @@
+/* ==== BASE ==== */
+.raghad-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-family: inherit;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* ==== SIZES ==== */
+.raghad-btn.sm {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.raghad-btn.md {
+  padding: 10px 22px;
+  font-size: 14px;
+}
+
+.raghad-btn.lg {
+  padding: 14px 36px;
+  font-size: 16px;
+}
+
+.raghad-btn.icon {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+}
+
+/* ==== VARIANTS ==== */
+.raghad-btn.default {
+  background: #c8a27c;
+  color: #ffffff;
+}
+.raghad-btn.default:hover {
+  background: #b38b60;
+}
+
+.raghad-btn.outline {
+  background: transparent;
+  border: 1px solid #c8a27c;
+  color: #c8a27c;
+}
+.raghad-btn.outline:hover {
+  background: #c8a27c;
+  color: #ffffff;
+}
+
+.raghad-btn.dark {
+  background: #2b2b2b;
+  color: white;
+}
+.raghad-btn.dark:hover {
+  background: black;
+}
+
+.raghad-btn.ghost {
+  background: transparent;
+  color: #2b2b2b;
+}
+.raghad-btn.ghost:hover {
+  background: #f3ede7;
+}
+
+/* Disabled */
+.raghad-btn:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}

@@ -1,0 +1,24 @@
+.raghad-tooltip-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.raghad-tooltip {
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: .2s;
+  font-size: 12px;
+}
+
+.raghad-tooltip-wrap:hover .raghad-tooltip {
+  opacity: 1;
+}
